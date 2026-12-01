@@ -1,16 +1,10 @@
-# 🎄 advent of code solutions
+# 🎄 Advent of Code 2024
 
 [![build](https://github.com/Aliyyiakbar/advent-of-code-solutions/actions/workflows/build.yml/badge.svg)](https://github.com/Aliyyiakbar/advent-of-code-solutions/actions/workflows/build.yml)
 
-my solutions to [advent of code](https://adventofcode.com) — 2024 and 2025 in c++
+my solutions to [advent of code 2024](https://adventofcode.com/2024) in c++
 
 <!-- TABLE-START -->
-
-## [2025](https://adventofcode.com/2025)
-
-| Day | Problem | Part 1 | Part 2 |
-| :-: | ------- | :----: | :----: |
-| 01 | [Secret Entrance](https://adventofcode.com/2025/day/1) | [cpp](2025/day01/part1.cpp) | [cpp](2025/day01/part2.cpp) |
 
 ## [2024](https://adventofcode.com/2024)
 
