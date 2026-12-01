@@ -27,5 +27,4 @@ My solutions to Advent of Code 2024 in C++.
 | 09 | [Disk Fragmenter](https://adventofcode.com/2024/day/9) | ⭐⭐ | [cpp](day09/part1.cpp) | [cpp](day09/part2.cpp) | - |
 | 10 | [Hoof It](https://adventofcode.com/2024/day/10) | ⭐⭐ | [cpp](day10/part1.cpp) | [cpp](day10/part2.cpp) | - |
 
-
 <!-- TABLE-END -->
